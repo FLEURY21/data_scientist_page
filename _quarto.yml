@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "May the data be with you"
+
+  page-footer: 
+    right: "This page is built [Quarto](https://quarto.org/)"
+    left: "Untitled © 1999 by Jane Doe is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International"
+  
+  navbar:
+    search: true
+    right:
+    - icon: linkedin
+      text: LinkedIn
+      url: https://www.linkedin.com/in/maxime-fleury-/
+    - icon: github
+      text: Github
+      url: https://github.com/FLEURY21/
+    left:
+    - text: "Curriculum vitæ"
+      href: my_page_CV.qmd
+    - text: "My Articles and Projects"
+      href: my_references_page.qmd
+format:
+  html:
+    theme:
+      light: United
+      dark: United

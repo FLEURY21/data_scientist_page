@@ -1,0 +1,49 @@
+---
+format:
+  html:
+    toc: true
+    toc-location: left
+    self-contained: true
+    css: styles.css
+---
+
+<details style="position: fixed; right: 0; top: 80px; padding: 10px; background: none; width: 350px;">
+  <summary style="cursor:pointer;"><strong>📌 Link and website</strong></summary>
+  
+  <u><strong>Links</strong></u>
+
+  **contact:** fleurym@ipc.unicancer.fr or maxime.pro221@gmail.com
+  
+  **Linkdin:** [My Linkdin](https://www.linkedin.com/in/maxime-fleury-/)
+  
+  **GitHub:** [Some of my projects here](https://github.com/FLEURY21/)
+
+
+<u>**Community**</u> 
+
+**My Biostatistical team website:** [Innostatclinical](https://innostatclinical.com/en/)
+
+
+</details>
+
+
+All my presentation (course, conference, interview, vignette) and scientist articles are listed on this page.
+
+
+
+# Presentation, Vignette and interview
+
+All my Vignette are a part of Biostatistics and Methodology team. You can found all infomation about my work team [Here](https://innostatclinical.com/en/).
+
+- [Clinical Graphics Gallery (Full text)](https://fleury21.github.io/clinical_graphics_page/graphics_theoric_interest.html)
+
+
+# Articles
+
+**Coming soon**
+
+# Course and Conferences
+
+**Coming soon**
+
+
