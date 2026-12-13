@@ -9,7 +9,7 @@ website:
     search: true
     left:
       - text: "CV"
-        href: my_cv_page.qmd
+        href: my_page_CV.qmd
       - text: "Articles and talks"
         href: my_reference_page.qmd
     right:
