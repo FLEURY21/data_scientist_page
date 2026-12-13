@@ -1,0 +1,168 @@
+---
+title: "Maxime Fleury"
+format: 
+  html:
+    toc: false
+    self-contained: true
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/maxime-fleury-/
+    - icon: github
+      text: GitHub
+      href: https://github.com/FLEURY21/
+    - icon: envelope
+      text: Email
+      href: mailto:maxime.pro221@gmail.com
+image: profile2.png
+---
+
+::: {.lead-in}
+
+<div style="text-align: justify;">
+I am a **data scientist - Biostatistician** with diverse experience in **bioinformatics, biostatistics and programming**. I am driven by the desire to **solve complex problems using statistics, computer science, and AI**.
+
+My passion for data analysis and programming fuels my continuous learning, especially in exploring new areas of statistics and life science topics. As a practitioner of **Aikido (3th Kyu)**, I value effort, **discipline**, and **active listening**. The guidance of my sensei deeply inspires me and supports both my personal and professional growth. Just like in martial arts, I am committed to continually refining my technical skills and staying alert to emerging methodological approaches in my field.
+
+I apply rigorous statistical methods to address complex problems and present solutions, using **Python, R, SAS and SQL** to prepare, **analyze**, and **clearly present data for informed decision-making**.
+
+I am also trained in working with the **French national health data system (SNDS)**, allowing me to access and manage large-scale datasets within a secure and regulated framework.
+</div>
+
+:::
+
+
+# What I do
+
+![How I turn a complex question into a decision-ready analysis.](viz1.PNG){fig-alt="Workflow diagram: complex problems in life science go through data preprocessing (CDISC, ADaM), statistical analysis (machine learning, survival, longitudinal, quality of life) and reporting (dashboards, graphics), backed by bibliography and adapted mathematical methods, to produce regulatory-grade reports and articles."}
+
+
+# Skills
+
+::: {.skill-group}
+### Languages
+[Python]{} [R]{} [SAS]{} [SQL]{} [Bash]{} [Quarto]{} [SPARK]{} [LaTex]{}
+:::
+
+::: {.skill-group}
+### Statistics
+[Survival analysis and Cox models]{} [Mixed models]{} [Regression and logistic model]{} [Longitudinal binary data]{}  [Monte Carlo sample size]{}  [Quality-of-life scores (QLQ-C30, EQ-5D, SF-12, GIQLI)]{} [Machine learning]{} [Deep learning]{} [Descriptive statistics]{}
+:::
+
+
+::: {.skill-group}
+### Data and standards
+[CDISC SDTM and ADaM processing]{} [SNDS and Health Data Hub]{} [ICH, FDA and EMA reporting]{} [Relational data modelling]{} [articles]{} [Advanced visualisation]{}
+:::
+
+
+::: {.skill-group}
+### Libraries and tools
+[pandas]{} [NumPy]{} [scikit-learn]{} [scikit-survival]{} [statsmodels]{} [SciPy]{} [TensorFlow]{} [Matplotlib, Seaborn, Plotly]{} [tidyverse]{} [ggplot2]{} [gtsummary]{} [SAS SGPlot]{} [proc SAS]{} [Quarto]{} [lme4]{}
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## The full map of my toolbox
+![](pack.PNG){fig-alt="Map of the Python, SAS and R libraries I use for advanced visualisation, statistics and data processing."}
+:::
+
+
+# Experience
+
+::: {.timeline}
+
+::: {.tl-item .current}
+[December 2024 to present]{.tl-date}
+
+### Biostatistician
+[Institut Paoli-Calmettes, Marseille]{.tl-org}
+
+- Custom statistical methods built for specific research questions.
+- Data processing to the CDISC standard and the ADaM data model.
+- Automated analysis workflows in SAS, Python and R: descriptive statistics, survival analysis, Cox models, AI models, mixed models.
+- SNDS project with the Health Data Hub.
+- Advanced visualisation
+- Interactive dashboards and web platforms built with Quarto.
+- Structured analysis reports and articles to scientific standards (ICH, FDA, EMA).
+:::
+
+::: {.tl-item}
+[February to August 2024]{.tl-date}
+
+### Health data scientist, M2 internship
+[Institut Paoli-Calmettes, Marseille]{.tl-org}
+
+- Set up a single-cell data pipeline.
+- Built a data model and database from scratch.
+- Data processing and analysis (statistics, machine learning).
+:::
+
+::: {.tl-item}
+[April to August 2023]{.tl-date}
+
+### Bioinformatician, M1 internship
+[Theoretical Biochemistry Laboratory (IBPC), Paris]{.tl-org}
+
+- 3D modelling and dynamic simulation of a protein SLO1.
+:::
+
+::: {.tl-item}
+[July 2021]{.tl-date}
+
+### Biostatistics, voluntary L2 internship
+[Institut Paoli-Calmettes, Marseille]{.tl-org}
+
+- Statistical evaluation of the efficacy of breast cancer chemotherapy (multivariate and survival analysis).
+:::
+
+:::
+
+# Education
+
+::: {.timeline}
+
+::: {.tl-item}
+[2025]{.tl-date}
+
+### Permanent authorisation to access the SNDS
+[Institut 4.10]{.tl-org}
+:::
+
+::: {.tl-item}
+[2022 to 2024]{.tl-date}
+
+### Master's in Bioinformatics (M1 and M2)
+[Université de Rennes]{.tl-org}
+
+::: {.chips}
+[Machine and deep learning]{} [Statistics]{} [Remote sensing]{} [Python, R, Cypher, SPARQL, SQL, Bash]{} [FAIR data]{} [Semantic web]{} [Relational databases]{} [Burrows-Wheeler compression]{} [Structural biology]{} [Sequencing (single-cell, RNA-seq, ATAC-seq, ChIP-seq)]{} [Genome dynamics and evolution]{}
+:::
+:::
+
+::: {.tl-item}
+[2019 to 2022]{.tl-date}
+
+### Bachelor's in Mathematics
+[Aix-Marseille Université]{.tl-org}
+
+::: {.chips}
+[Probability and statistics]{} [Algebra]{} [Real analysis]{} [Algorithms]{} [Arithmetic]{} [Differential equations and calculus]{} [Topology]{} [Philosophy of mathematics]{} [Euclidean geometry]{} [Python and informatics]{}
+:::
+:::
+
+:::
+
+::: {.contact}
+**Get in touch.** [maxime.pro221@gmail.com](mailto:maxime.pro221@gmail.com) or, for work at the institute, [fleurym@ipc.unicancer.fr](mailto:fleurym@ipc.unicancer.fr).
+
+My team's biostatistics and methodology work: [Innostatclinical](https://innostatclinical.com/en/).
+:::
+
+
+
+
+

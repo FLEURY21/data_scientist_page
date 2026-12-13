@@ -1,0 +1,42 @@
+---
+title: "Articles and talks"
+format: 
+  html:
+    toc: true
+    toc-location: left
+    toc-title: "On this page"
+    self-contained: true
+    
+
+---
+
+# Articles
+
+::: {.entry}
+[Peer-reviewed article, 2026]{.entry-kind}
+
+[Cocquebert J, Charrier N, Zemmour C, Fleury M. Comparison of manual, semiautomatic, and automatic radiopharmaceutical drug injection sampling methods for PET-computed tomography examinations in a monocentric cohort of 25 333 administrations (2007-2025). Nucl Med Commun. 2027 Jan 1;48(1):75-80. doi: 10.1097/MNM.0000000000002223. Epub 2026 Dec 8. PMID: 43158535.](https://pubmed.ncbi.nlm.nih.gov/43158535/){.entry-title}
+
+[Cocquebert J., Charrier N., Zemmour C., **Fleury M.** *Nuclear Medicine Communications*. doi:10.1097/MNM.0000000000002223]{.entry-meta}
+:::
+
+# Talks and interviews
+
+::: {.entry}
+[Video interview]{.entry-kind}
+
+[The biostatistician's role in a clinical trial](https://www.youtube.com/watch?v=IiVv-cS9w10&list=PLWBVMabTPxcOOtruQ36FbDjRiMDhJUmJs&index=4){.entry-title}
+
+[Video on YouTube]{.entry-meta}
+:::
+
+# Teaching material
+
+::: {.entry}
+[Vignette, Biostatistics and Methodology team]{.entry-kind}
+
+[Clinical Graphics Gallery](https://fleury21.github.io/clinical_graphics_gallery/graphics_theoric_interest.html){.entry-title}
+
+[A gallery of the graphics used in clinical research and what each one is for. More of my team's work is on [Innostatclinical](https://innostatclinical.com/en/).]{.entry-meta}
+:::
+

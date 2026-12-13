@@ -1,0 +1,153 @@
+/*-- scss:defaults --*/
+
+// Shared by the light and dark themes. Colours live in theme-light.scss / theme-dark.scss.
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap");
+
+$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "IBM Plex Serif", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$border-radius: .5rem;
+$navbar-padding-y: .6rem;
+
+/*-- scss:rules --*/
+
+// ---------- Base ----------
+body { font-feature-settings: "kern", "liga"; }
+main.content { text-align: left; }
+p, li { max-width: 68ch; }
+strong, b { font-weight: 600; color: inherit; }
+a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+h1, .h1 { font-size: 1.75rem; letter-spacing: -.01em; margin-top: 3.5rem; }
+h2, .h2 { font-size: 1.25rem; }
+h1:not(.title) {
+  border-bottom: 0;
+  padding-bottom: 0;
+  display: flex; align-items: center; gap: .75rem;
+}
+// a short "axis tick" in front of each section title
+h1:not(.title)::before {
+  content: ""; width: 1.5rem; height: 2px; background: var(--accent); flex: none;
+}
+
+// ---------- Navbar ----------
+.navbar { border-bottom: 1px solid var(--rule); }
+.navbar .navbar-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.15rem; }
+.navbar .nav-link.active { box-shadow: inset 0 -2px 0 var(--accent); }
+
+// ---------- About hero (trestles template) ----------
+div.quarto-about-trestles {
+  margin-top: 1.5rem;
+  .about-entity { padding-right: 2rem; }
+  .about-image { border: 3px solid var(--surface); box-shadow: 0 0 0 1px var(--rule); }
+  .about-entity .title, h1.title { font-size: 2.4rem; letter-spacing: -.02em; line-height: 1.1; margin-top: 1.25rem; }
+  .about-entity .subtitle, p.subtitle { color: var(--muted); font-size: 1.05rem; text-align: center; }
+  .about-entity .about-links { gap: .5rem; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .about-entity .about-link {
+    width: auto; flex: 0 0 auto; margin: 0;
+    border: 1px solid var(--rule); border-radius: 999px; background: var(--surface);
+    color: var(--ink); padding: .35rem .9rem; font-size: .9rem;
+    &:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  }
+  .about-contents { border-left: 0; }
+}
+
+.lead-in { font-size: 1.15rem; line-height: 1.6; }
+
+// ---------- Kaplan-Meier demo ----------
+.km-demo {
+  margin: 2rem 0 1rem; padding: 1.25rem 1.25rem .75rem;
+  border: 1px solid var(--rule); border-radius: .75rem; background: var(--surface);
+  .cell-output-display { margin: 0; }
+  .code-copy-button, .code-copy-outer-scaffold > button { display: none; }
+  form { --label-width: 9.5rem; margin-bottom: .25rem; }
+  input { accent-color: var(--accent); }
+  figure, svg { max-width: 100%; }
+}
+.km-demo button {
+  font: inherit; font-size: .9rem; font-weight: 500;
+  color: var(--accent); background: transparent;
+  border: 1px solid var(--accent); border-radius: 999px; padding: .3rem 1rem; cursor: pointer;
+  &:hover { background: var(--accent); color: var(--bg); }
+}
+.km-caption { color: var(--muted); font-size: .9rem; margin: .25rem 0 0; }
+.km-medians { font-size: .95rem; margin: .5rem 0 0; }
+.arm-control { color: var(--arm-control); font-weight: 600; }
+.arm-treat { color: var(--arm-treat); font-weight: 600; }
+
+// ---------- Skill chips ----------
+.chips > p, .skill-group > p {
+  display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 1rem; max-width: none;
+}
+.chips > p > span, .skill-group > p > span {
+  max-width: none; margin: 0;
+  border: 1px solid var(--rule); border-radius: 999px; padding: .15rem .7rem;
+  font-size: .88rem; background: var(--surface);
+}
+.skill-group h3 { font-family: $font-family-sans-serif; font-size: 1rem; font-weight: 600; margin: 1.25rem 0 .25rem; }
+
+// ---------- Timeline (experience and education) ----------
+.timeline { position: relative; margin: 1.5rem 0 0; padding-left: 1.75rem; }
+.timeline::before {
+  content: ""; position: absolute; left: .35rem; top: .4rem; bottom: .4rem;
+  width: 2px; background: var(--rule);
+}
+.tl-item { position: relative; padding-bottom: 2rem; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::before {
+  content: ""; position: absolute; left: -1.75rem; top: .45rem;
+  width: .85rem; height: .85rem; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--accent);
+}
+.tl-item.current::before { background: var(--accent); }
+.tl-item h3 { font-size: 1.1rem; margin: 0; }
+.tl-date { display: block; color: var(--muted); font-size: .88rem; margin-bottom: .1rem; }
+.tl-org { display: block; color: var(--accent); font-weight: 500; margin-bottom: .5rem; }
+.tl-item ul { padding-left: 1.1rem; margin-bottom: 0; }
+.tl-item li { margin-bottom: .3rem; }
+.tl-item li::marker { color: var(--muted); }
+.tl-item .chips { margin-top: .6rem; }
+
+// ---------- Publications / talks ----------
+.entry { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.entry:last-of-type { border-bottom: 0; }
+.entry-kind { color: var(--muted); font-size: .85rem; }
+.entry-title { font-family: $headings-font-family; font-size: 1.1rem; font-weight: 500; margin: .15rem 0 .25rem; }
+.entry-meta { color: var(--muted); font-size: .92rem; margin: 0; }
+
+// ---------- Contact card ----------
+.contact {
+  margin-top: 3rem; padding: 1.25rem 1.5rem;
+  border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 .75rem .75rem 0;
+  p { margin: .2rem 0; }
+}
+
+// ---------- Footer ----------
+.nav-footer { border-top: 1px solid var(--rule); font-size: .85rem; }
+
+// ---------- Wide screens: identity stays pinned on the left, CV scrolls on the right ----------
+@media (min-width: 992px) {
+  div.quarto-about-trestles {
+    grid-column: screen-start-inset / screen-end-inset;
+    width: 100%; max-width: 1160px; margin-left: auto; margin-right: auto;
+    align-items: flex-start;
+    .about-entity { flex: 0 0 30%; position: sticky; top: 5.5rem; }
+    .about-contents { min-width: 0; padding-left: 2.5rem; }
+  }
+}
+
+// ---------- Small screens ----------
+@media (max-width: 767.98px) {
+  html { font-size: 16px; }
+  h1, .h1 { margin-top: 2.5rem; }
+  .quarto-about-trestles .about-entity { padding-right: 0; }
+  .km-demo { padding: 1rem .75rem .5rem; form { --label-width: 100%; } }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}

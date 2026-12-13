@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+
+// Dark palette: the same two arms, lifted for a dark slate background.
+$body-bg: #121B23;
+$body-color: #E3E9EE;
+$primary: #4CC2B9;
+$secondary: #D193C4;
+$link-color: #4CC2B9;
+$navbar-bg: #121B23;
+$navbar-fg: #E3E9EE;
+$navbar-hl: #4CC2B9;
+$footer-bg: #121B23;
+$footer-fg: #9AA8B4;
+$border-color: #2A3742;
+$code-color: #D193C4;
+
+/*-- scss:rules --*/
+
+:root {
+  --bg: #121B23;
+  --surface: #18232D;
+  --ink: #E3E9EE;
+  --muted: #9AA8B4;
+  --rule: #2A3742;
+  --accent: #4CC2B9;
+  --arm-control: #D193C4;
+  --arm-treat: #4CC2B9;
+}
+
+// His diagrams are drawn on white: give them a soft white mat so they do not glare.
+main img.img-fluid { background: #fff; border-radius: .5rem; padding: .5rem; }

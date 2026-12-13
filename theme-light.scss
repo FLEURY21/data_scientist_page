@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+
+// Light palette: cool paper, slate ink, the two arms of a trial (teal, plum).
+$body-bg: #FAFBFC;
+$body-color: #1E2A36;
+$primary: #0E716C;            // teal, treatment arm, links and focus
+$secondary: #8B4A7E;          // plum, control arm
+$link-color: #0E716C;
+$navbar-bg: #FAFBFC;
+$navbar-fg: #1E2A36;
+$navbar-hl: #0E716C;
+$footer-bg: #FAFBFC;
+$footer-fg: #5A6875;
+$border-color: #DCE3E9;
+$code-color: #8B4A7E;
+
+/*-- scss:rules --*/
+
+:root {
+  --bg: #FAFBFC;
+  --surface: #FFFFFF;
+  --ink: #1E2A36;
+  --muted: #5A6875;
+  --rule: #DCE3E9;
+  --accent: #0E716C;
+  --arm-control: #8B4A7E;
+  --arm-treat: #0E716C;
+}
